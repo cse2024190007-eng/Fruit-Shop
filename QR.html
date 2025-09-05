@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <style>
+        /* Basic styling for the QR code container */
+        #qrcode {
+            width: 160px;
+            height: 160px;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Generate QR Code</h1>
+    <div id="qrcode"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        // Create a new QRCode object
+        var qrcode = new QRCode(document.getElementById("qrcode"), {
+            text: "main.html",
+            width: 160, // width of the QR code
+            height: 160, // height of the QR code
+            colorDark : "#000000", // dark color
+            colorLight : "#ffffff", // light color
+            correctLevel : QRCode.CorrectLevel.H // error correction level
+        });
+    </script>
+</body>
+</html>
